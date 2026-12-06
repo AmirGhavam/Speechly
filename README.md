@@ -11,7 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/platform-macOS%2014%2B-blue?style=flat-square" alt="macOS 14+" />
-  <img src="https://img.shields.io/badge/arch-Apple%20Silicon%20%26%20Intel-purple?style=flat-square" alt="Universal Binary" />
+  <img src="https://img.shields.io/badge/arch-Apple%20Silicon%20%26%20Intel%20(untested)-purple?style=flat-square" alt="Universal Binary" />
   <img src="https://img.shields.io/badge/Swift-5.9%2B-orange?style=flat-square" alt="Swift" />
   <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT License" />
 </p>
@@ -44,7 +44,7 @@
 
 ## Requirements
 
-- **macOS 14.0 (Sonoma)** or later (Apple Silicon or Intel)
+- **macOS 14.0 (Sonoma)** or later (Apple Silicon; universal `arm64` + `x86_64` binary is built, though Intel `x86_64` has not been runtime-tested)
 - **Swift 5.9+** / Xcode Command Line Tools
 - Optional (installed on demand from within the app for Phonon-2 / Piper):
   - `uv` or `python3`
