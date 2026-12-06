@@ -11,10 +11,20 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/platform-macOS%2014%2B-blue?style=flat-square" alt="macOS 14+" />
-  <img src="https://img.shields.io/badge/arch-Apple%20Silicon%20%26%20Intel%20(untested)-purple?style=flat-square" alt="Universal Binary" />
+  <img src="https://img.shields.io/badge/arch-Apple%20Silicon-purple?style=flat-square" alt="Apple Silicon" />
   <img src="https://img.shields.io/badge/Swift-5.9%2B-orange?style=flat-square" alt="Swift" />
   <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT License" />
 </p>
+
+---
+
+## Screenshots
+
+<p align="center">
+  <img src="assets/screenshot-stt.png" alt="Speechly — Speech-to-Text Mode" width="85%" />
+</p>
+
+> A short screen recording of the app is also available at [`assets/demo.mp4`](assets/demo.mp4).
 
 ---
 
@@ -28,7 +38,7 @@
 
 ### Speech-to-Text (STT)
 - **Dual STT Backends**:
-  - **Whisper (`whisper.cpp`)** — native universal C++ inference (`tiny`, `base`, `small`, `medium`, `large-v3-turbo`, `large-v3`, and English-only variants) with speed/accuracy ratings and multi-language translation.
+  - **Whisper (`whisper.cpp`)** — native C++ inference (`tiny`, `base`, `small`, `medium`, `large-v3-turbo`, `large-v3`, and English-only variants) with speed/accuracy ratings and multi-language translation.
   - **Phonon-2 (`fermion-research`)** — next-generation ASR models (`phonon-2`, `phonon-2.5`, `phonon-2.5-en`) with automatic catalog updates and version preservation so older downloaded models remain usable.
 - **Music & Lyrics Mode**: Tuned for songs to avoid repeated lines, skip instrumental sections, and export synced `.lrc` lyric files.
 - **Multiple Output Formats**: Plain text (`.txt`), timestamped `.srt` / `.vtt` subtitles, and `.lrc` lyrics.
@@ -44,7 +54,7 @@
 
 ## Requirements
 
-- **macOS 14.0 (Sonoma)** or later (Apple Silicon; universal `arm64` + `x86_64` binary is built, though Intel `x86_64` has not been runtime-tested)
+- **macOS 14.0 (Sonoma)** or later (Apple Silicon)
 - **Swift 5.9+** / Xcode Command Line Tools
 - Optional (installed on demand from within the app for Phonon-2 / Piper):
   - `uv` or `python3`
@@ -53,7 +63,7 @@
 
 ## Building from Source
 
-The included [`build_app.sh`](build_app.sh) script automatically downloads the prebuilt `whisper.xcframework` (`whisper.cpp`), compiles a universal binary (`arm64` + `x86_64`), renders the app icon, and packages `build/Speechly.app` and `build/Speechly.dmg`.
+The included [`build_app.sh`](build_app.sh) script automatically downloads the prebuilt `whisper.xcframework` (`whisper.cpp`), compiles the app binary, renders the app icon, and packages `build/Speechly.app` and `build/Speechly.dmg`.
 
 ```bash
 git clone https://github.com/AmirGhavam/Speechly.git
@@ -74,7 +84,7 @@ open "build/Speechly.app"
 ```text
 Speechly/
 ├── Package.swift                  # Swift Package Manager manifest
-├── build_app.sh                   # Universal .app & .dmg build script
+├── build_app.sh                   # .app & .dmg build script
 ├── Scripts/
 │   └── make_icon.swift            # Programmatic macOS app icon generator
 ├── Sources/
@@ -85,7 +95,9 @@ Speechly/
 │       ├── AppState.swift         # Observable application state & downloads
 │       └── Views.swift            # SwiftUI interface
 └── assets/
-    └── banner.png                 # README hero visual
+    ├── banner.png                 # README hero visual
+    ├── screenshot-stt.png         # Speech-to-Text interface screenshot
+    └── demo.mp4                   # Short app screen recording
 ```
 
 ---
