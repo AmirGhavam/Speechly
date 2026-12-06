@@ -24,8 +24,6 @@
   <img src="assets/screenshot-stt.png" alt="Speechly — Speech-to-Text Mode" width="85%" />
 </p>
 
-> A short screen recording of the app is also available at [`assets/demo.mp4`](assets/demo.mp4).
-
 ---
 
 ## Overview
@@ -96,8 +94,7 @@ Speechly/
 │       └── Views.swift            # SwiftUI interface
 └── assets/
     ├── banner.png                 # README hero visual
-    ├── screenshot-stt.png         # Speech-to-Text interface screenshot
-    └── demo.mp4                   # Short app screen recording
+    └── screenshot-stt.png         # Speech-to-Text interface screenshot
 ```
 
 ---
