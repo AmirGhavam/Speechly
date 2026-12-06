@@ -1,0 +1,20 @@
+# Swift & Xcode
+.build/
+.swiftpm/
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Prebuilt binary dependencies (downloaded by build_app.sh)
+Vendor/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Secrets & local environment
+.env
+.env.*
+*.pem
+*.key
